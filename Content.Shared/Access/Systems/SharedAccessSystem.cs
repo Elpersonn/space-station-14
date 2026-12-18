@@ -6,7 +6,7 @@ namespace Content.Shared.Access.Systems
 {
 
     [Flags]
-    enum AccessType : long
+    public enum AccessType : long
     {
         Maintenance = 1L,
         External = 1L << 1,
@@ -53,7 +53,7 @@ namespace Content.Shared.Access.Systems
     }
     
     [Flags]
-    enum AccessGroups : long
+    public enum AccessGroups : long
     {
         Cargo = AccessType.Quartermaster | AccessType.Cargo | AccessType.Salvage,
         Medical = AccessType.ChiefMedicalOfficer | AccessType.Medical | AccessType.Chemistry | AccessType.Paramedic,

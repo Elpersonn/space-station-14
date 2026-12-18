@@ -25,14 +25,14 @@ public sealed partial class AccessReaderComponent : Component
     /// The set of tags that will automatically deny an allowed check, if any of them are present.
     /// </summary>
     [DataField]
-    public HashSet<ProtoId<AccessLevelPrototype>> DenyTags = new();
+    public AccessType DenyTags = default!;
 
     /// <summary>
     /// List of access groups that grant access to this reader. Only a single matching group is required to gain access.
     /// A group matches if it is a subset of the set being checked against.
     /// </summary>
     [DataField("access")]
-    public List<HashSet<ProtoId<AccessLevelPrototype>>> AccessLists = new();
+    public AccessType AccessList = default!;
 
     /// <summary>
     /// An unmodified copy of the original list of the access groups that grant access to this reader.
