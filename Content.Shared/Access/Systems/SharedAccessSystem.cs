@@ -4,6 +4,69 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Access.Systems
 {
+
+    [Flags]
+    enum AccessType : long
+    {
+        Maintenance = 1L,
+        External = 1L << 1,
+        Command = 1L << 2,
+        Captain = 1L << 3,
+        HeadOfPersonnel = 1L << 4,
+        EmergencyShuttleRepealAll = 1L << 5,
+        Cryogenics = 1L << 6,
+        Quartermaster = 1L << 7,
+        Cargo = 1L << 8,
+        Salvage = 1L << 9,
+        ChiefEngineer = 1L << 10,
+        Engineering = 1L << 11,
+        Atmospherics = 1L << 12,
+        ChiefMedicalOfficer = 1L << 13,
+        Medical = 1L << 14,
+        Chemistry = 1L << 15,
+        Paramedic = 1L << 16,
+        ResearchDirector = 1L << 17,
+        Research = 1L << 18,
+        Xenoborg = 1L << 19,
+        Wizard = 1L << 20,
+        NuclearOperative = 1L << 21,
+        SyndicateAgent = 1L << 22,
+        Borg = 1L << 23,
+        BasicSilicon = 1L << 24,
+        StationAi = 1L << 25,
+        Bar = 1L << 26,
+        Kitchen = 1L << 27,
+        Hydroponics = 1L << 28,
+        Service = 1L << 29,
+        Janitor = 1L << 30,
+        Theatre = 1L << 31,
+        Chapel = 1L << 32,
+        Lawyer = 1L << 33,
+        HeadOfSecurity = 1L << 34,
+        Security = 1L << 35,
+        Armory = 1L << 36,
+        Brig = 1L << 37,
+        Detective = 1L << 38,
+        GenpopEnter = 1L << 39,
+        GenpopLeave = 1L << 40,
+        CentralCommand = 1L << 41,
+    }
+    
+    [Flags]
+    enum AccessGroups : long
+    {
+        Cargo = AccessType.Quartermaster | AccessType.Cargo | AccessType.Salvage,
+        Medical = AccessType.ChiefMedicalOfficer | AccessType.Medical | AccessType.Chemistry | AccessType.Paramedic,
+        Security = AccessType.HeadOfSecurity | AccessType.Security | AccessType.Armory | AccessType.Brig | AccessType.Detective | AccessType.Cryogenics,
+        Engineering = AccessType.ChiefEngineer | AccessType.Engineering | AccessType.Atmospherics,
+        Research = AccessType.ResearchDirector | AccessType.Research,
+        Command = AccessType.Captain | AccessType.HeadOfPersonnel | AccessType.Command | AccessType.Cryogenics 
+        | AccessType.ChiefEngineer | AccessType.ChiefMedicalOfficer | AccessType.ResearchDirector | AccessType.Quartermaster,
+        Service = AccessType.Bar | AccessType.Kitchen | AccessType.Hydroponics | AccessType.Service | AccessType.Janitor 
+        | AccessType.Theatre | AccessType.Chapel | AccessType.Lawyer,
+        Silicon = AccessType.Borg | AccessType.BasicSilicon | AccessType.StationAi,
+
+    }
     public abstract partial class SharedAccessSystem : EntitySystem
     {
         public override void Initialize()

@@ -1,0 +1,135 @@
+# Access index to text dictionary
+- type: AccessList
+  1:
+    id: Maintenance
+    name: id-card-access-level-maintenance
+  2:
+    id: External
+    name: id-card-access-level-external
+  3:
+    id: Command
+    name: id-card-access-level-command
+  4:
+    id: Captain
+    name: id-card-access-level-captain
+  5:
+    id: HeadOfPersonnel
+    name: id-card-access-level-head-of-personnel
+  6:
+    id: EmergencyShuttleRepealAll
+    name: id-card-access-level-emergency-shuttle-repeal
+  7:
+    id: Cryogenics
+    name: id-card-access-level-cryogenics
+  8:
+    id: Quartermaster
+    name: id-card-access-level-quartermaster
+  9:
+    id: Cargo
+    name: id-card-access-level-cargo
+  10:
+    id: Salvage
+    name: id-card-access-level-salvage
+  11:
+    id: ChiefEngineer
+    name: id-card-access-level-chief-engineer
+  12:
+    id: Engineering
+    name: id-card-access-level-engineering
+  13:
+    id: Atmospherics
+    name: id-card-access-level-atmospherics
+  14:
+    id: ChiefMedicalOfficer
+    name: id-card-access-level-chief-medical-officer
+  15:
+    id: Medical
+    name: id-card-access-level-medical
+  16:
+    id: Chemistry
+    name: id-card-access-level-chemistry
+  17:
+    id: Paramedic
+    name: id-card-access-level-paramedic
+  18:
+    id: ResearchDirector
+    name: id-card-access-level-research-director
+  19:
+    id: Research
+    name: id-card-access-level-research
+  20:
+    id: Xenoborg
+    name: id-card-access-level-basic-xenoborg
+  21:
+    id: Wizard
+    name: id-card-access-level-wizard
+  22:
+    id: NuclearOperative
+    name: id-card-access-level-nuclear-operative
+  23:
+    id: SyndicateAgent
+    name: id-card-access-level-syndicate-agent
+  24:
+    id: Borg
+    name: id-card-access-level-borg
+  25:
+    id: BasicSilicon
+    name: id-card-access-level-basic-silicon
+  26:
+    id: StationAi
+    name: id-card-access-level-station-ai
+  27:
+    id: Bar
+    name: id-card-access-level-bar
+  28:
+    id: Kitchen
+    name: id-card-access-level-kitchen
+  29:
+    id: Hydroponics
+    name: id-card-access-level-hydroponics
+  30:
+    id: Service
+    name: id-card-access-level-service
+  31:
+    id: Janitor
+    name: id-card-access-level-janitor
+  32:
+    id: Theatre
+    name: id-card-access-level-theatre
+  33:
+    id: Chapel
+    name: id-card-access-level-chapel
+  34:
+    id: Lawyer
+    name: id-card-access-level-lawyer
+  35:
+    id: HeadOfSecurity
+    name: id-card-access-level-head-of-security
+  36:
+    id: Security
+    name: id-card-access-level-security
+  37:
+    id: Armory
+    name: id-card-access-level-armory
+  38:
+    id: Brig
+    name: id-card-access-level-brig
+  39:
+    id: Detective
+    name: id-card-access-level-detective
+  40:
+    id: GenpopEnter
+    name: id-card-access-level-genpop-enter
+  41:
+    id: GenpopLeave
+    name: id-card-access-level-genpop-leave
+  42:
+    id: CentralCommand
+    name: id-card-access-level-central-command
+# i give up, these are the raw group numbers
+  896:
+    id: Cargo
+    name: id-card-access-group-cargo
+  122880:
+    id: Medical
+    name: id-card-access-group-medical
